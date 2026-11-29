@@ -1,0 +1,15 @@
+Today's Learning:
+
+1. Understand Secrets Management and secure credential handling.
+2. Learn vulnerability management and security risk assessment.
+3. Understand security gates and scanning in CI/CD pipelines.
+4. Learn Kubernetes security and access control (RBAC).
+5. Understand DevSecOps pipeline integration using Jenkins, SonarQube, Snyk, and Trivy.
+
+Tomorrow's Learning:
+
+1. Understand GCP architecture, regions, zones, and global infrastructure.
+2. Learn Google Compute Engine (GCE) and virtual machine creation.
+3. Understand Google Cloud Storage (GCS) and storage classes.
+4. Learn IAM roles, policies, and access management.
+5. Understand VPC networks, subnets, firewall rules, and networking basics.
