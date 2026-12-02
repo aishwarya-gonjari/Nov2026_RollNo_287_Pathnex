@@ -1,0 +1,16 @@
+Today's Learning:
+
+1. Understand SRE architecture, principles, and responsibilities.
+2. Learn SLI, SLO, SLA, and Error Budget concepts.
+3. Understand incident management, RCA, MTTR, and MTBF.
+4. Learn application monitoring using Prometheus and Grafana.
+5. Understand high availability, fault tolerance, and disaster recovery.
+
+Tomorrow's Learning:
+
+1. Understand Secrets Management and secure credential handling.
+2. Learn vulnerability management and security risk assessment.
+3. Understand security gates and scanning in CI/CD pipelines.
+4. Learn Kubernetes security and access control (RBAC).
+5. Understand DevSecOps pipeline integration using Jenkins, SonarQube, Snyk, and Trivy.
+
